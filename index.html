@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narmatha Portfolio</title>
+  <style>
+    body {
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      margin: 0;
+      color: #e9f1fb;
+      background-image:url("background image 2.jpeg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-attachment: fixed;
+    }
+    
+    nav {
+      background: #fcf9f9;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li a {
+      color: rgb(19, 18, 18);
+      padding: 1rem 1.5rem;
+      display: block;
+      text-decoration: none;
+    }
+    nav ul li a:hover {
+      background: #e6750d;
+    }
+
+    section {
+      display: none;
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+      height: 100vh;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    section.active {
+      display: block;
+    }
+
+    h2 {
+      color: #e8ebee;
+      margin-bottom: 1rem;
+    }
+
+    .profile {
+      text-align: center;
+      padding: 2rem;
+    }
+    .profile img {
+      border-radius: 50%;
+      width: 200px;
+      height: 200px;
+      transition: 0.3s;
+    }
+    img:hover {
+      transform: rotate(3deg) scale(1.1);
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    /* Card Layout */
+    .container {
+      display: flex;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      padding: 2rem;
+    }
+    .card {
+      border-radius: 15px;
+      margin: 20px;
+      cursor: pointer;
+      padding: 1rem;
+      height: 100px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .card h3 {
+      color: #f1e8e8;
+    }
+    .card:hover {
+      transform: scale(1.1);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+    .card.active {
+      background-color: #4a90e2;
+      color: #f8f5f1;
+    }
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      background: #333;
+      color: rgb(250, 246, 246);
+      padding: 1rem;
+    }
+    .icons {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+    }
+    .icons a {
+      text-decoration: none;
+      color: white;
+      font-size: 30px;
+      transition: transform 0.3s, color 0.3s;
+    }
+    .icons a:hover {
+      transform: scale(1.2);
+      color: #024c58;
+       transition: all 0.3s ease;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <ul>
+      <li><a href="#" onclick="showSection('home')">Home</a></li>
+      <li><a href="#" onclick="showSection('about')">About</a></li>
+      <li><a href="#" onclick="showSection('skills')">Skills</a></li>
+      <li><a href="#" onclick="showSection('internship')">Internship</a></li>
+      <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="active profile">
+    <img src="c:\Users\LENOVO\Downloads\WhatsApp Image 2026-05-27 at 2.23.58 PM.jpeg" alt="Profile Photo">
+    <h1>Narmatha Karthikeyan</h1>
+    <p>Final Year Engineering Student | Web Developer & Programmer</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About</h2>
+    <p>Final year engineering student passionate about web development and programming. Skilled in HTML, CSS, JavaScript, and Python, with a strong desire to learn, innovate, and contribute to technology-driven projects.</p>
+    <strong>BE Electrical and Electronics Engineering</strong>
+    <p>P.A. College of Engineering and Technology</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="container">
+      <div class="card"><h3>Python</h3></div>
+      <div class="card"><h3>HTML</h3></div>
+      <div class="card"><h3>CSS</h3></div>
+      <div class="card"><h3>C Programming</h3></div>
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section id="internship">
+    <h2>Internship</h2>
+    <div class="container">
+      <div class="card">
+        <h3>Electrical Intern – Robotics Engineering</h3>
+        <h3>MEC, Coimbatore | Dec 2024</h3>
+          <h3>Design & testing of electrical systems</h3>
+          <h3>Practical experience in wiring design</h3>
+          <h3>Troubleshooting & repair</h3>
+          <h3>Collaboration on robotics projects</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email: <a href="mailto:narmathakarthikeyan901@gmail.com">narmathakarthikeyan901@gmail.com</a></p>
+      <p>Phone: <a href="tel:+919524133309">+91 95241 33309</a></p>
+    </div>
+    <div class="icons">
+      <!-- WhatsApp -->
+      <a href="https://wa.me/919524133309" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/narmatha-karthikeyan-41557438b" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <!-- Gmail -->
+      <a href="mailto:narmathakarthikeyan901@gmail.com">
+        <i class="fas fa-envelope"></i>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Narmatha Karthikeyan | Portfolio</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
